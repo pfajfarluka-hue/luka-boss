@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Luka Boss</string>
+    <string name="notification_channel_name">Kolesarska tura</string>
+    <string name="notification_running">Luka Boss beleži tvojo turo</string>
+    <string name="notification_paused">Tura je na pavzi</string>
+</resources>
+
